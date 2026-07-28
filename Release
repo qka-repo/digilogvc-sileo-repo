@@ -1,0 +1,29 @@
+Architectures: iphoneos-arm64 iphoneos-arm64e
+Codename: ios
+Components: main
+Date: Tue, 28 Jul 2026 13:18:21 +0000
+Description: VcamDigilog packages for jailbroken iOS devices
+Label: DigilogVC
+Origin: DigilogVC
+Suite: stable
+Version: 1.0
+MD5Sum:
+ 820bfdde66e2fbd0327f2368ade18f56             1559 Packages
+ 8d052f1c368120072f5686a170146d66              829 Packages.bz2
+ 0a4c11bd21161d3c00865914986f97b1              717 Packages.gz
+ f9e3dd77b44df72be6d7de22a6050cc5              756 Packages.xz
+SHA1:
+ a965e67cbe418cbd7f3cf4042fda71285c9a27a6             1559 Packages
+ cacd0a6cccc1dbfe21322567733b86b2d1e85f80              829 Packages.bz2
+ 18c99be8135d8ff43f975bd6c8d097ff7c2d8c45              717 Packages.gz
+ 001975307c940fa7e7e9596cb869f29a0d7c15dc              756 Packages.xz
+SHA256:
+ 0bd71b7791b8b83114bcf525025830595072c22529e6939c810956f1905f8ea0             1559 Packages
+ 65b340c2b6c52ffb638e5915020e7356b2a360ffbf38d9e58c69143912bf23b5              829 Packages.bz2
+ 71d840870a9dbc93f7f25042484cce8ca8aade0f52eb5d57a6e72bd28babdaf2              717 Packages.gz
+ 79fad59aef19f64b58d6d134164b696b1a22e6e84c5407a18d632dad68e2869f              756 Packages.xz
+SHA512:
+ 6527888d6bbfe524dc1409abf75f3f505e323e763efee9037802ba65f131c3b51bf5917a729b0b5de024efcdf7f3f1830a981f8efdd0d57c18bf0d0a5af6f12d             1559 Packages
+ 8d55d910f57ae8f37f6b62acb2230b65767815f236f681cd2faa2da444c746400c9c9adf681cf82f66f402bc5560e6a99ca93aac929ce01217698bc029289cab              829 Packages.bz2
+ 0675484536a42794c96b6a2bcc01d3606a5d1c197859444398065f78a452c3d3056284320c2a3950f8515fbec6299f0601698c0e34e06f03f8e86a363419b877              717 Packages.gz
+ f971844923dcb3ee89346bc7c0778b85b87609e012543168e0425a20c83de612740f8bb8c07ff2f2778f0a99f1c9ea4cb928625a562f59720b79f46caa421022              756 Packages.xz

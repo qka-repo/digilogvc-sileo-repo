@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131a">
+  <title>DigilogVC Repo</title>
+  <style>
+    :root { color-scheme: dark; font-family: ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; color: #f7f8fa; background: radial-gradient(circle at 20% 0%, #283157 0, transparent 35%), #10131a; }
+    main { width: min(680px, calc(100% - 32px)); padding: 52px 0; }
+    .eyebrow { color: #8ca0ff; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; font-size: 12px; }
+    h1 { margin: 10px 0 12px; font-size: clamp(40px, 9vw, 72px); line-height: .95; letter-spacing: -.055em; }
+    .lead { max-width: 560px; color: #b9c0cf; font-size: 18px; line-height: 1.55; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0; }
+    button, .button { appearance: none; border: 0; border-radius: 14px; padding: 13px 18px; color: white; background: #647cff; font: inherit; font-weight: 700; text-decoration: none; cursor: pointer; }
+    button.secondary { background: #232937; color: #dfe4ee; }
+    .card { margin-top: 28px; padding: 22px; border: 1px solid #2c3445; border-radius: 20px; background: rgba(27, 32, 43, .75); box-shadow: 0 18px 60px rgba(0,0,0,.22); }
+    .card h2 { margin: 0 0 8px; font-size: 20px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .tag { padding: 6px 9px; border-radius: 999px; color: #cdd5e7; background: #282f3f; font-size: 13px; }
+    #source { overflow-wrap: anywhere; color: #aeb9d0; }
+    #status { min-height: 24px; color: #9ce7bd; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Sileo APT repository</div>
+    <h1>DigilogVC</h1>
+    <p class="lead">Nguồn cài đặt VcamDigilog cho thiết bị iOS jailbreak. Hỗ trợ bản rootless và RootHide.</p>
+    <div class="actions">
+      <a class="button" id="sileo" href="#">Thêm vào Sileo</a>
+      <button class="secondary" id="copy" type="button">Sao chép nguồn</button>
+    </div>
+    <div id="status" role="status" aria-live="polite"></div>
+    <section class="card">
+      <h2>VcamDigilog Protected</h2>
+      <p>Phiên bản 1.1.18-174+digilogvc15.protected1 · hỗ trợ iOS 15–16.</p>
+      <div class="meta">
+        <span class="tag">Rootless · iphoneos-arm64</span>
+        <span class="tag">RootHide · iphoneos-arm64e</span>
+      </div>
+    </section>
+    <p>Nguồn: <span id="source"></span></p>
+  </main>
+  <script>
+    const source = new URL('./', window.location.href).href;
+    document.querySelector('#source').textContent = source;
+    document.querySelector('#sileo').href = `sileo://source/${source}`;
+    document.querySelector('#copy').addEventListener('click', async () => {
+      await navigator.clipboard.writeText(source);
+      document.querySelector('#status').textContent = 'Đã sao chép địa chỉ nguồn.';
+    });
+  </script>
+</body>
+</html>

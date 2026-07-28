@@ -1,0 +1,40 @@
+Package: vcamdigilog
+Architecture: iphoneos-arm64e
+Version: 1.1.18-174+digilogvc15.protected1
+Section: Tweaks
+Maintainer: digilogvc
+Installed-Size: 1092
+Provides: com.lumiere.vcamlumiere
+Depends: firmware (>= 15.0), firmware (<< 17.0), mobilesubstrate | substitute | libhooker
+Conflicts: com.lumiere.vcamlumiere
+Replaces: com.lumiere.vcamlumiere
+Filename: pool/vcamdigilog-roothide.deb
+Size: 174264
+MD5sum: dfcf2898f42d932e4225d00862de6007
+SHA1: f235e83ff5693af62ff8efcc3607c32c1f6e2dff
+SHA256: ea6efe747d30b35e13932b1582db9702c2a905e303c04649c8107cc977870b28
+SHA512: 5b991f5b89f21d9acd74291afd7bc3936ad236012c3067ba821a6401716c3d873ce7820b289eb49aadc7055f4e5c40fda2bdb9b6f86ff6a36308f8b8ce0701f6
+Description: Virtual Camera RTMP By digilogvc
+Name: VcamDigilog
+Author: digilogvc
+
+Package: vcamdigilog
+Architecture: iphoneos-arm64
+Version: 1.1.18-174+digilogvc15.protected1
+Section: Tweaks
+Maintainer: digilogvc
+Installed-Size: 1092
+Provides: com.lumiere.vcamlumiere
+Depends: firmware (>= 15.0), firmware (<< 17.0), mobilesubstrate | substitute | libhooker
+Conflicts: com.lumiere.vcamlumiere
+Replaces: com.lumiere.vcamlumiere
+Filename: pool/vcamdigilog-rootless.deb
+Size: 175308
+MD5sum: 43c247a7dee9a0f4555c4fd8265a98f9
+SHA1: a0ea0fa84238f716f7f96c215e9ceafc4f8fc349
+SHA256: 10f48926e27f9d09af71178cac26526dd9ab1e0b11ebd05989963e9d71d72d5c
+SHA512: 48e1284c48dafe22112c11852682c84429eb9dff72197e800d14c03ad01bcdafb345b47cf5a23d90dfdfc6961e384b34d1589ef5487214b12cb44587917a6a75
+Description: Virtual Camera RTMP By digilogvc
+Name: VcamDigilog
+Author: digilogvc
+
